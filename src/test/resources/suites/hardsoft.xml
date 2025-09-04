@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="HardSoftSuite">
+    <listeners>
+        <listener class-name="core.TestListener"/>
+    </listeners>
+    <parameter name="browser" value="chrome"/>
+    <test name="Hard vs Soft">
+        <classes>
+            <class name="tests.HomePageValidationTest"/>
+        </classes>
+    </test>
+</suite>
